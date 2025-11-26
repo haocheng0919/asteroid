@@ -63,8 +63,7 @@ while True:
     for asteroid in asteroids:
         for shot in shots:
             if asteroid.collides_with(shot):
-                log_event("asteroid_shot")
-                asteroid.kill()
+                asteroid.split()
                 shot.kill()
 
     # ----- 使用 group 统一绘制 -----
